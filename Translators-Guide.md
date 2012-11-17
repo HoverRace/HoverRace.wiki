@@ -1,3 +1,7 @@
+# Editing translations
+
+ * [Translating on Windows](Translators-Guide-(Windows))
+
 # Adding a new language
 
 First, Update po/hoverrace.pot.  On Windows, run the build/update-po.cmd script.  On Linux, run "make" in the "po" directory.
