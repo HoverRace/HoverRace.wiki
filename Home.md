@@ -17,3 +17,7 @@ HoverRace is an online racing game originally written by Grokksoft in the mid-19
 # For Testers
 
  * [Reporting Bugs](https://github.com/HoverRace/HoverRace/wiki/Reporting-Bugs)
+
+# For Translators
+
+ * [Translators Guide](https://github.com/HoverRace/HoverRace/wiki/Translators-Guide)
