@@ -1,6 +1,6 @@
 # Source documentation
 
-We're using [http://www.doxygen.org/ Doxygen] for inline source documentation.
+We're using [Doxygen](http://www.doxygen.org/) for inline source documentation.
 
 # A note on portability
 
@@ -154,4 +154,3 @@ Looking at existing code and imitating its formatting provides a good place to s
 
         return lReturnValue;
     }
-
