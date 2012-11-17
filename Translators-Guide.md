@@ -1,6 +1,6 @@
 # Editing translations
 
- * [Translating on Windows](Translators-Guide-(Windows))
+ * [Translating on Windows](Translators-Guide-for-Windows)
 
 # Adding a new language
 
