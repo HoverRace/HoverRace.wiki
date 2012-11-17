@@ -13,3 +13,7 @@ HoverRace is an online racing game originally written by Grokksoft in the mid-19
  * [Linux Development Environment](Linux-Development-Environment)
  * [Coding Standards](Coding-Standards)
  * [Command Line Options](Command-Line)
+
+# For Testers
+
+ * [Reporting Bugs](Reporting-Bugs)
