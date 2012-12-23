@@ -12,16 +12,17 @@
  * OpenAL and FreeALUT
  * Lua 5.1 and Luabind 0.7 or later
  * SDL 1.2.10 or later
+ * [libxdg-basedir](http://n.ethz.ch/~nevillm/download/libxdg-basedir/)
  * Boost libraries
    * ASIO
    * Filesystem
    * Thread
 
-## Ubuntu 9.04 (Jaunty) and later, Debian 6.0 (squeeze) and later
+## Ubuntu 10.04 (Lucid) and later, Debian 6.0 (squeeze) and later
 
     sudo apt-get install build-essential autoconf automake libtool pkg-config \
         gettext libcurl4-gnutls-dev libyaml-dev libopenal-dev libalut-dev \
-        liblua5.1-0-dev libluabind-dev libois-dev libsdl-dev \
+        liblua5.1-0-dev libluabind-dev libois-dev libsdl-dev libxdg-basedir-dev \
         libboost-filesystem-dev libboost-thread-dev
 
 # Generating Makefiles
