@@ -45,7 +45,7 @@ If the configure script succeeded:
 
 This will build what little has been ported to Linux.
 
-# Editing the *.ac and *.am files
+# Editing the \*.ac and \*.am files
 
 If you edit the configure.ac file, you should re-run autogen.sh.
 
