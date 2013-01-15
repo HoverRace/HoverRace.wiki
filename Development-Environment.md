@@ -23,8 +23,8 @@ Once installed, you'll need to point Visual Studio at where you installed the Bo
  1. View -> Property Manager
  2. Open any of the projects, then any configuration, and double-click on the "Microsoft.Cpp.Win32.user" item.
  3. Select "VC++ Directories"
- 4. In "Include Directories", add the folder for where Boost was installed (e.g. "C:\Program Files\boost\boost_1_43_0").
- 5. In "Library Directories", add the "lib" folder under where Boost was installed (e.g. "C:\Program Files\boost\boost_1_43_0\lib").
+ 4. In "Include Directories", add the folder for where Boost was installed (e.g. "C:\\Program Files\\boost\\boost\_1\_43\_0").
+ 5. In "Library Directories", add the "lib" folder under where Boost was installed (e.g. "C:\\Program Files\\boost\\boost\_1\_43\_0\\lib").
 
 ## OpenAL SDK
 
@@ -35,8 +35,8 @@ Once installed, you'll need to point Visual Studio at where you installed the Op
  1. View -> Property Manager
  1. Open any of the projects, then any configuration, and double-click on the "Microsoft.Cpp.Win32.user" item.
  1. Select "VC++ Directories"
- 1. In "Include Directories", add the "include" folder under where the SDK was installed (e.g. "C:\OpenAL\include").
- 1. In "Library Directories", add the "libs\Win32" folder under where the SDK was installed (e.g. "C:\OpenAL\libs\Win32").
+ 1. In "Include Directories", add the "include" folder under where the SDK was installed (e.g. "C:\\OpenAL\\include").
+ 1. In "Library Directories", add the "libs\\Win32" folder under where the SDK was installed (e.g. "C:\\OpenAL\\libs\\Win32").
 
 ## DirectX SDK
 
@@ -49,5 +49,5 @@ Once installed (like Boost) you will need to tell Visual Studio where to find th
  1. View -> Property Manager
  1. Open any of the projects, then any configuration, and double-click on the "Microsoft.Cpp.Win32.user" item.
  1. Select "VC++ Directories"
- 1. In "Include Directories", add the "Include" folder under where the SDK was installed (e.g. "D:\DirectX SDK\Include").
- 1. In "Library Directories", add the "Lib\x86" folder under where the SDK was installed (e.g. "D:\DirectX SDK\Lib\x86").
+ 1. In "Include Directories", add the "Include" folder under where the SDK was installed (e.g. "D:\\DirectX SDK\\Include").
+ 1. In "Library Directories", add the "Lib\\x86" folder under where the SDK was installed (e.g. "D:\\DirectX SDK\\Lib\\x86").
