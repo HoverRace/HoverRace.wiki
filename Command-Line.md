@@ -24,6 +24,10 @@ Note: These apply to version 1.23 and later unless otherwise noted.
 
     Safe mode -- use default configuration values.  Use this if your configuration gets screwed up.
 
+ * `--skip-startup-warning`
+
+    (2.0) Disable the unstable branch warning that normally appears on startup.
+
  * `-V`, `--version`
 
     (1.24) Display the version number and exit.
