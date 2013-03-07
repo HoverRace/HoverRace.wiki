@@ -1,6 +1,6 @@
-Currently, HoverRace only builds on Windows, using Microsoft Visual Studio 2010.  All editions of Visual Studio 2010, _including the free [Visual C++ Express](http://www.microsoft.com/express/downloads/#2010-Visual-CPP) edition,_ are supported.
+The stable (1.24) branch of HoverRace only builds on Windows, using Microsoft Visual Studio 2010.  All editions of Visual Studio 2010, _including the free [Visual C++ Express](http://www.microsoft.com/express/downloads/#2010-Visual-CPP) edition,_ are supported.
 
-The Linux port is currently at the proof-of-concept stage.
+HoverRace 2.0 in the master branch builds on Windows (again using MSVC 2010 or Visual C++ Express 2010) and Linux (using GCC 4.6 or later).  Other Unix-y platforms may work using the Linux build, but are untested.
 
 # Visual Studio .suo setup
 
