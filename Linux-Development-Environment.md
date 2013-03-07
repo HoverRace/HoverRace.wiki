@@ -2,6 +2,8 @@
 
 # Requirements
 
+HoverRace 1.24 ("1.24" branch):
+
  * GNU Make
  * GCC 4.3 or later
  * The GNU Autotools: Autoconf, Automake, and Libtool
@@ -18,12 +20,23 @@
    * Filesystem
    * Thread
 
+HoverRace 2.0 (master branch):
+
+ * All of the above, plus:
+   * GCC 4.6 or later
+   * Boost.Signals2
+   * SDL_Pango 0.1.2 or later
+
 ## Ubuntu 10.04 (Lucid) and later, Debian 6.0 (squeeze) and later
 
     sudo apt-get install build-essential autoconf automake libtool pkg-config \
         gettext libcurl4-gnutls-dev libyaml-dev libopenal-dev libalut-dev \
         liblua5.1-0-dev libluabind-dev libois-dev libsdl-dev libxdg-basedir-dev \
         libboost-filesystem-dev libboost-thread-dev
+
+Extra dependencies to build the master branch:
+
+    sudo apt-get install libsdl-pango-dev
 
 # Generating Makefiles
 
