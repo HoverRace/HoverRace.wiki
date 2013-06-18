@@ -20,6 +20,10 @@ Note: These apply to version 1.23 and later unless otherwise noted.
 
     Allow multiple instances.  You can also hold down the Caps Lock key.
 
+ * `--no-accel`
+
+    Failsafe mode: Disable accelerated (e.g. OpenGL) renderer.
+
  * `-s`
 
     Safe mode -- use default configuration values.  Use this if your configuration gets screwed up.
