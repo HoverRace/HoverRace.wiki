@@ -22,7 +22,7 @@ Note: These apply to version 1.23 and later unless otherwise noted.
 
  * `--no-accel`
 
-    Failsafe mode: Disable accelerated (e.g. OpenGL) renderer.
+    (2.0) Failsafe mode: Disable accelerated (e.g. OpenGL) renderer.
 
  * `-s`
 
