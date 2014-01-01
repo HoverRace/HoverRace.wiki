@@ -28,3 +28,26 @@ Once installed you will need to tell Visual Studio where to find the DirectX SDK
  1. Select "VC++ Directories"
  1. In "Include Directories", add the "Include" folder under where the SDK was installed (e.g. "D:\\DirectX SDK\\Include").
  1. In "Library Directories", add the "Lib\\x86" folder under where the SDK was installed (e.g. "D:\\DirectX SDK\\Lib\\x86").
+
+## Setting up the OpenAL SDK
+
+Add an environment variable called `OPENALDIR` that points to where the OpenAL SDK was installed.
+
+# Running CMake
+
+On Windows, we use CMake to generate the Visual Studio project files.  CMake comes with a GUI for running CMake, installed as "CMake (cmake-gui)" in the Start menu.
+
+ 1. Set **Where is the source code** to the folder where you cloned the HoverRace repository (e.g. "C:\\Projects\\HoverRace")
+ 1. Set **Where to build the binaries** to a _new_ folder.  This can be anywhere you like.
+ 1. For each of the following settings, click on the "Add Entry" button to add a new configuration entry:
+   * `BOOST_INCLUDEDIR` (string) - Typically, the root of your Boost installation (e.g. "C:\\Libraries\\boost_1_53")
+   * `BOOST_LIBRARYDIR` (string) - Where the _32-bit_ Boost libraries were installed (e.g. "C:\\Libraries\\boost_1_53\\lib32")
+ 1. Press the "Configure" button.  When prompted for a generator, select the Visual Studio version being used, with the "Use default native compilers" option:
+   * **Visual Studio 10** for Visual Studio 2010 and Visual C++ 2010 Express.
+   * **Visual Studio 11** for Visual Studio 2012 and Visual Studio Express 2012.
+   * **Visual Studio 12** for Visual Studio 2013 and Visual Studio Express 2013.
+ 1. If everything went well, press the "Generate" button to generate the project files.
+
+You will now have a "hoverrace.sln" file in the destination directory which you can open with Visual Studio.  It contains all of the projects necessary to build HoverRace.
+
+_Note:_ To run HoverRace from Visual Studio, right-click on the "hoverrace" project in the Solution Explorer and select "Set as Default".
