@@ -16,7 +16,6 @@ We currently support Visual Studio 2010 (_aka_ Visual Studio 10.0) and later, in
    * DirectX - can be installed in two different ways:
      * [Windows 8.1 SDK](http://msdn.microsoft.com/en-US/windows/desktop/bg162891) - Newest SDK, but reportedly difficult to get to work properly with Visual Studio 2010 in some situations.
      * [DirectX June 2010 SDK](http://www.microsoft.com/en-us/download/details.aspx?id=6812) - Older SDK, but easier to get working.
-   * OpenAL - The SDK isn't officially available anymore, but may be still out there somewhere.  We're [migrating to SDL_mixer](https://github.com/HoverRace/HoverRace/issues/206) soon!
 
 ## Setting up the DirectX SDK
 
@@ -28,10 +27,6 @@ Once installed you will need to tell Visual Studio where to find the DirectX SDK
  1. Select "VC++ Directories"
  1. In "Include Directories", add the "Include" folder under where the SDK was installed (e.g. "D:\\DirectX SDK\\Include").
  1. In "Library Directories", add the "Lib\\x86" folder under where the SDK was installed (e.g. "D:\\DirectX SDK\\Lib\\x86").
-
-## Setting up the OpenAL SDK
-
-Add an environment variable called `OPENALDIR` that points to where the OpenAL SDK was installed.
 
 # Running CMake
 
