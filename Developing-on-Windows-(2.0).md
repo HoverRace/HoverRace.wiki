@@ -1,4 +1,4 @@
-**WORK IN PROGRESS** - This is preliminary documentation for HoverRace 2.0 using CMake.  For the stable (1.24) branch, see: [Windows Development Environment](https://github.com/HoverRace/HoverRace/wiki/Development-Environment)
+This is preliminary documentation for HoverRace 2.0 using CMake.  For the stable (1.24) branch, see: [Windows Development Environment](https://github.com/HoverRace/HoverRace/wiki/Development-Environment)
 
 # Supported compilers on Windows
 
