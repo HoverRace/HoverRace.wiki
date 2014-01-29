@@ -4,7 +4,7 @@ This is preliminary documentation for HoverRace 2.0 using CMake.  For the stable
 # Supported compilers on Linux
 
  * GCC 4.6
- * Clang 3.2 _(experimental)_
+ * Clang 3.2
 
 # Dependencies
 
