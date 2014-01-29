@@ -10,8 +10,8 @@ HoverRace is an online racing game originally written by Grokksoft in the mid-19
 
  * [GitHub](https://github.com/HoverRace/HoverRace/wiki/GitHub)
  * 2.0 (new development)
-   * [Developing on Windows (2.0)](https://github.com/HoverRace/HoverRace/wiki/Developing-on-Windows-(2.0\))
-   * [Developing on Linux (2.0)](https://github.com/HoverRace/HoverRace/wiki/Developing-on-Linux-(2.0\))
+   * [Developing on Windows (2.0)](https://github.com/HoverRace/HoverRace/wiki/Developing-on-Windows-(2.0))
+   * [Developing on Linux (2.0)](https://github.com/HoverRace/HoverRace/wiki/Developing-on-Linux-(2.0))
  * 1.24 (stable branch)
    * [Windows Development Environment](https://github.com/HoverRace/HoverRace/wiki/Development-Environment)
    * [Linux Development Environment](https://github.com/HoverRace/HoverRace/wiki/Linux-Development-Environment)
