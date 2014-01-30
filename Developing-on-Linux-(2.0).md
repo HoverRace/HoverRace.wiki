@@ -33,3 +33,12 @@ On Linux, we use CMake to generate the makefiles.  Create a new subdirectory (e.
     $ cd build
     $ cmake ..
     $ make
+
+## Using a different compiler than default
+
+If you want to use a different compiler than the system default, set `CC` and `CXX`:
+
+    $ mkdir build
+    $ cd build
+    $ CC=clang CXX=clang++ cmake ..
+    $ make
