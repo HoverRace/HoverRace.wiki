@@ -42,3 +42,12 @@ If you want to use a different compiler than the system default, set `CC` and `C
     $ cd build
     $ CC=clang CXX=clang++ cmake ..
     $ make
+
+## Specifying where to find Boost
+
+If you do not wish to use your distro's Boost package and instead have installed Boost separately, set the `BOOST_ROOT` variable.  If you have already run CMake once, remember to delete the CMakeCache.txt file first!
+
+    $ mkdir build
+    $ cd build
+    $ cmake -D BOOST_ROOT:string=/opt/boost-1.55 ..
+    $ make
