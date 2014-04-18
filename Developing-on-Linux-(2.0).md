@@ -11,9 +11,9 @@ This is preliminary documentation for HoverRace 2.0 using CMake.  For the stable
 
 SDL 2.0.0 or later is required, along with the standard extension libraries: SDL_image and SDL_ttf.
 
-*Ubuntu 13.05 "Raring" and Linux Mint 15 and earlier:* Snapshot PPA: https://launchpad.net/~zoogie/+archive/sdl2-snapshots
+*Ubuntu 13.10 "Saucy" and Linux Mint 16 "Petra" and earlier:* Snapshot PPA: https://launchpad.net/~zoogie/+archive/sdl2-snapshots
 
-*Ubuntu 13.10 "Saucy" and Debian unstable:* Packages are available from the distro, but untested.
+*Ubuntu 14.04 LTS "Trusty" and Debian unstable:* Packages are available from the distro, but untested.
 
 ## Basic dependencies
 
