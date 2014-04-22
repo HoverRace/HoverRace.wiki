@@ -2,8 +2,8 @@ This is preliminary documentation for HoverRace 2.0 using CMake.  For the stable
 
 # Supported compilers on Linux
 
- * GCC 4.6
- * Clang 3.2
+ * GCC 4.8
+ * Clang 3.3
 
 # Dependencies
 
@@ -17,12 +17,17 @@ SDL 2.0.0 or later is required, along with the standard extension libraries: SDL
 
 ## Basic dependencies
 
-**Ubuntu 12.04 (Precise) and later, Debian 7.0 (wheezy) and later**
+**Ubuntu 14.04 (Trusty) and later, Debian 7.0 (wheezy) and later**
 
     sudo apt-get install build-essential cmake pkg-config libxdg-basedir-dev \
-        gettext libcurl4-gnutls-dev libyaml-dev libopenal-dev libalut-dev \
+        gettext libcurl4-gnutls-dev libopenal-dev libalut-dev \
         libboost-filesystem-dev libboost-thread-dev \
         libsdl2-dev libsdl2-image-dev libsdl2-ttf-dev
+
+Additionally, if you want to build with Clang 3.4 instead of GCC 4.8:
+
+    sudo apt-get install clang-3.4 \
+        libboost-filesystem1.54-dev libboost-thread1.54-dev
 
 # Running CMake
 
