@@ -44,3 +44,15 @@ On Windows, we use CMake to generate the Visual Studio project files.  CMake com
 You will now have a "hoverrace.sln" file in the destination directory which you can open with Visual Studio.  It contains all of the projects necessary to build HoverRace.
 
 _Note:_ To run HoverRace from Visual Studio, right-click on the "HoverRace" project in the Solution Explorer and select "Set as Default".
+
+## CMake on Windows tips
+
+### Close Visual Studio when regenerating project files
+
+If CMake (e.g. via cmake-gui) regenerates the project files while the projects are open, Visual Studio will ask to reload the project files.  This seems useful, but doing so closes all of the opened files and changes the per-project tab colors (if using an extension like VS Power Tools).
+
+### Skip the CMake project check on every build
+
+If you're running CMake manually (which is only really needed if adding / removing source files), then having CMake run automatically during each build is just slowing things down.
+
+Set the `CMAKE_SUPPRESS_REGENERATION` (BOOL) configuration entry to `true` to skip this step from being generated in the project files.
