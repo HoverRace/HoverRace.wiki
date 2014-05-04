@@ -12,7 +12,7 @@ We currently support Visual Studio 2013 (_aka_ Visual Studio 12.0), including th
    * [CMake](http://www.cmake.org/)
  * Libraries
    * [Boost](http://boost.teeks99.com/) - any version later than 1.42 is supported.
-     * [Boost 1.55 Installer (32-bit for Visual Studio 2013)](http://boost.teeks99.com/bin/1.55.0/boost_1_55_0-msvc-12.0-32.exe)
+     * [Boost 1.55 Installer (32-bit for Visual Studio 2013)](http://sourceforge.net/projects/boost/files/boost-binaries/1.55.0-build2/boost_1_55_0-msvc-12.0-32.exe/download)
    * DirectX - can be installed in two different ways:
      * [Windows 8.1 SDK](http://msdn.microsoft.com/en-US/windows/desktop/bg162891) - Newest SDK.
      * [DirectX June 2010 SDK](http://www.microsoft.com/en-us/download/details.aspx?id=6812) - Older SDK.
