@@ -1,0 +1,25 @@
+## [master](https://github.com/HoverRace/HoverRace/tree/master)
+
+[2.0 Milestone](https://github.com/HoverRace/HoverRace/issues/milestones) - HoverRace 2.x branch.
+
+---
+
+## [1.24](https://github.com/HoverRace/HoverRace/tree/1.24)
+
+[1.24 Milestone](https://github.com/HoverRace/HoverRace/issues/milestones) - HoverRace 1.x branch. 
+
+Currently unmaintained -- there's some loose ends, but with some feature-cutting and bug fixes could in theory be made into a release if somebody wants to take it.
+
+## [curl](https://github.com/HoverRace/HoverRace/tree/curl)
+
+Experiment in bringing in libcurl as an external library that's built with the rest of the sources (like we do with Lua and Luabind).  This is mainly for the benefit of the Windows build (it's a bit of a pain to keep the DLL updated since we disable so many features).
+
+## [page](https://github.com/HoverRace/HoverRace/tree/page)
+
+[#252](https://github.com/HoverRace/HoverRace/issues/252)
+
+Experiment in supporting formatted text in UI widgets.
+
+## [rulebook](https://github.com/HoverRace/HoverRace/tree/rulebook)
+
+Ongoing unstable branch for major changes to how rulebooks are defined.  ~~Sometimes~~ often completely broken.
