@@ -22,4 +22,6 @@ Experiment in supporting formatted text in UI widgets.
 
 ## [rulebook](https://github.com/HoverRace/HoverRace/tree/rulebook)
 
+[#248](https://github.com/HoverRace/HoverRace/issues/248)
+ 
 Ongoing unstable branch for major changes to how rulebooks are defined.  ~~Sometimes~~ often completely broken.
