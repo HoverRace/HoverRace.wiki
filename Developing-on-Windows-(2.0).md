@@ -10,23 +10,10 @@ We currently support Visual Studio 2013 (_aka_ Visual Studio 12.0), including th
 
  * Tools
    * [CMake](http://www.cmake.org/)
+   * [Visual C++ Compiler November 2013 CTP](http://www.microsoft.com/en-us/download/details.aspx?id=41151)
  * Libraries
    * [Boost](http://boost.teeks99.com/) - any version later than 1.42 is supported.
      * [Boost 1.55 Installer (32-bit for Visual Studio 2013)](http://sourceforge.net/projects/boost/files/boost-binaries/1.55.0-build2/boost_1_55_0-msvc-12.0-32.exe/download)
-   * DirectX - can be installed in two different ways:
-     * [Windows 8.1 SDK](http://msdn.microsoft.com/en-US/windows/desktop/bg162891) - Newest SDK.
-     * [DirectX June 2010 SDK](http://www.microsoft.com/en-us/download/details.aspx?id=6812) - Older SDK.
-
-## Setting up the DirectX SDK
-
-_This only applies if you're using the DirectX June 2010 SDK!_
-
-Once installed you will need to tell Visual Studio where to find the DirectX SDK:
- 1. View -> Property Manager
- 1. Open any of the projects, then any configuration, and double-click on the "Microsoft.Cpp.Win32.user" item.
- 1. Select "VC++ Directories"
- 1. In "Include Directories", add the "Include" folder under where the SDK was installed (e.g. "D:\\DirectX SDK\\Include").
- 1. In "Library Directories", add the "Lib\\x86" folder under where the SDK was installed (e.g. "D:\\DirectX SDK\\Lib\\x86").
 
 # Running CMake
 
