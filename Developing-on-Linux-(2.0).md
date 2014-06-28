@@ -38,6 +38,12 @@ On Linux, we use CMake to generate the makefiles.  Create a new subdirectory (e.
     $ cmake ..
     $ make
 
+## Create a debug build
+
+The debug configuration enables debug symbols when building, making debugging easier.  Enable it with the `CMAKE_BUILD_TYPE` flag to CMake:
+
+    $ cmake -DCMAKE_BUILD_TYPE=Debug ..
+
 ## Using a different compiler than default
 
 If you want to use a different compiler than the system default, set `CC` and `CXX`:
