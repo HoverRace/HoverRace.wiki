@@ -43,3 +43,9 @@ If CMake (e.g. via cmake-gui) regenerates the project files while the projects a
 If you're running CMake manually (which is only really needed if adding / removing source files), then having CMake run automatically during each build is just slowing things down.
 
 Set the `CMAKE_SUPPRESS_REGENERATION` (BOOL) configuration entry to `true` to skip this step from being generated in the project files.
+
+## Crank up the compiler warning level
+
+We default to a reasonably-high warning level (`/W3`), but you can enable an even higher warning level by enabling the `HR_EXTRA_WARNINGS` configuration entry.
+
+This option is off by default since we don't guarantee that we compile cleanly at that level.
