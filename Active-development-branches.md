@@ -20,6 +20,10 @@ Experiment in bringing in libcurl as an external library that's built with the r
 
 Experiment in supporting formatted text in UI widgets.
 
+## [res](https://github.com/HoverRace/HoverRace/tree/res)
+
+New resource loader.
+
 ## [rulebook](https://github.com/HoverRace/HoverRace/tree/rulebook)
 
 [#248](https://github.com/HoverRace/HoverRace/issues/248)
