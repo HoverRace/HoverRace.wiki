@@ -22,9 +22,9 @@ Lambdas | :white_check_mark: | | :white_check_mark: | :white_check_mark: | :whit
 `nullptr` | :white_check_mark: | | :white_check_mark: | :white_check_mark: | :white_check_mark:
 Range `for` | :white_check_mark: | | :white_check_mark: | :white_check_mark: | :white_check_mark:
 **Uniform initialization** | | | | | |
-&nbsp;&nbsp;Local vars | :white_check_mark: | | :white_check_mark: | :white_check_mark: | :white_check_mark:
-&nbsp;&nbsp;Default params | :x: | | :white_check_mark: | :warning: | :white_check_mark: | [GCC PR c++/60367](https://gcc.gnu.org/bugzilla/show_bug.cgi?id=60367)
-&nbsp;&nbsp;Return value | :grey_question: | | :grey_question:| :grey_question:| :grey_question:
+&nbsp;&nbsp;&nbsp;&nbsp;Local vars | :white_check_mark: | | :white_check_mark: | :white_check_mark: | :white_check_mark:
+&nbsp;&nbsp;&nbsp;&nbsp;Default params | :x: | | :white_check_mark: | :warning: | :white_check_mark: | [GCC PR c++/60367](https://gcc.gnu.org/bugzilla/show_bug.cgi?id=60367)
+&nbsp;&nbsp;&nbsp;&nbsp;Return value | :grey_question: | | :grey_question:| :grey_question:| :grey_question:
 
 References:
 
