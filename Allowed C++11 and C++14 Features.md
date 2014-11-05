@@ -1,10 +1,11 @@
-This is a table of [C++11](https://en.wikipedia.org/wiki/C%2B%2B11)/[14](https://en.wikipedia.org/wiki/C%2B%2B14) features and whether we can use them or not.  In general, only features which are supported by all of our minimum supported compilers are allowed:
+This is a table of [C++11](https://en.wikipedia.org/wiki/C%2B%2B11)/[14](https://en.wikipedia.org/wiki/C%2B%2B14) features and whether we can use them or not.  In general, only features which are supported by all of our minimum supported compilers are allowed.
 
+*If a feature is not listed in this table, it is considered supported.*
 
 Compilers:
 
 * **VS** - Visual Studio 2013 + Nov 2013 CTP
-* **GCC** - GCC 4.8
+* **GCC** - GCC 4.8.0
 * **Clang** - Clang 3.3
 
 :white_check_mark: Supported |
@@ -14,7 +15,16 @@ Compilers:
 
 Feature | Can use? | &nbsp; | VS | GCC | Clang | Comments
 ------- | -------- | --- | --- | --- | ----- | ---
-Test | :white_check_mark: | | :x: | :grey_question: | :white_check_mark:
+`auto` | :white_check_mark: | | :white_check_mark: | :white_check_mark: | :white_check_mark:
+`delete` functions | :white_check_mark: | | :white_check_mark: | :white_check_mark: | :white_check_mark:
+`default` functions | :white_check_mark: | | :white_check_mark: | :white_check_mark: | :white_check_mark:
+Lambdas | :white_check_mark: | | :white_check_mark: | :white_check_mark: | :white_check_mark:
+`nullptr` | :white_check_mark: | | :white_check_mark: | :white_check_mark: | :white_check_mark:
+Range `for` | :white_check_mark: | | :white_check_mark: | :white_check_mark: | :white_check_mark:
+**Uniform initialization** | | | | | |
+&nbsp;&nbsp;Local vars | :white_check_mark: | | :white_check_mark: | :white_check_mark: | :white_check_mark:
+&nbsp;&nbsp;Default params | :x: | | :white_check_mark: | :warning: | :white_check_mark: | [GCC PR c++/60367](https://gcc.gnu.org/bugzilla/show_bug.cgi?id=60367)
+&nbsp;&nbsp;Return value | :grey_question: | | :grey_question:| :grey_question:| :grey_question:
 
 References:
 
