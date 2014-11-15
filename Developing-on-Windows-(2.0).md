@@ -2,9 +2,10 @@ This is preliminary documentation for HoverRace 2.0 using CMake.  For the stable
 
 # Supported compilers on Windows
 
-We currently support Visual Studio 2013 (_aka_ Visual Studio 12.0), including the free Express edition.
+We currently support Visual Studio 2013 (_aka_ Visual Studio 12.0), including the free Community and Express editions.
 
- * [Visual Studio Express 2013 for Windows Desktop](http://www.visualstudio.com/downloads/download-visual-studio-vs#d-express-windows-desktop)
+ * [Visual Studio Community 2013](http://www.visualstudio.com/products/visual-studio-community-vs)
+ * [Visual Studio Express 2013 for Windows Desktop](http://www.visualstudio.com/en-us/downloads/download-visual-studio-vs#DownloadFamilies_2)
 
 # Dependencies
 
