@@ -9,13 +9,14 @@ Compilers:
 * **Clang** - Clang 3.3
 
 :white_check_mark: Supported |
-:warning: Supported, but buggy |
+:warning: Supported, with limitations |
 :x: Unsupported |
 :grey_question: Unknown
 
 Feature | Can use? | &nbsp; | VS | GCC | Clang | Comments
 ------- | -------- | --- | --- | --- | ----- | ---
 `auto` | :white_check_mark: | | :white_check_mark: | :white_check_mark: | :white_check_mark:
+`constexpr` | :warning: | | :warning: | :white_check_mark: | :white_check_mark: | [Except member fns](http://herbsutter.com/2013/11/18/visual-c-compiler-november-2013-ctp/)
 `delete` functions | :white_check_mark: | | :white_check_mark: | :white_check_mark: | :white_check_mark:
 `default` functions | :white_check_mark: | | :white_check_mark: | :white_check_mark: | :white_check_mark:
 Lambdas | :white_check_mark: | | :white_check_mark: | :white_check_mark: | :white_check_mark:
