@@ -29,3 +29,4 @@ Range `for` | :white_check_mark: | | :white_check_mark: | :white_check_mark: | :
 References:
 
 * http://blogs.msdn.com/b/vcblog/archive/2013/12/02/c-11-14-core-language-features-in-vs-2013-and-the-nov-2013-ctp.aspx
+* http://blogs.msdn.com/b/vcblog/archive/2014/11/17/c-11-14-17-features-in-vs-2015-preview.aspx
