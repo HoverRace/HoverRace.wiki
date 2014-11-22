@@ -16,7 +16,7 @@ Compilers:
 Feature | Can use? | &nbsp; | VS | GCC | Clang | Comments
 ------- | -------- | --- | --- | --- | ----- | ---
 `auto` | :white_check_mark: | | :white_check_mark: | :white_check_mark: | :white_check_mark:
-`constexpr` | :warning: | | :warning: | :white_check_mark: | :white_check_mark: | [Except member fns](http://herbsutter.com/2013/11/18/visual-c-compiler-november-2013-ctp/)
+`constexpr` | :warning: | | :warning: | :white_check_mark: | :white_check_mark: | [vars and free fns](http://herbsutter.com/2013/11/18/visual-c-compiler-november-2013-ctp/#comment-13556)
 `delete` functions | :white_check_mark: | | :white_check_mark: | :white_check_mark: | :white_check_mark:
 `default` functions | :white_check_mark: | | :white_check_mark: | :white_check_mark: | :white_check_mark:
 Lambdas | :white_check_mark: | | :white_check_mark: | :white_check_mark: | :white_check_mark:
