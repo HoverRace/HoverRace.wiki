@@ -49,7 +49,7 @@ If you're running CMake manually (which is only really needed if adding / removi
 
 Set the `CMAKE_SUPPRESS_REGENERATION` (BOOL) configuration entry to `true` to skip this step from being generated in the project files.
 
-## Crank up the compiler warning level
+### Crank up the compiler warning level
 
 We default to a reasonably-high warning level (`/W3`), but you can enable an even higher warning level by enabling the `HR_EXTRA_WARNINGS` configuration entry.
 
