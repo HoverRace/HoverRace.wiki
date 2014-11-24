@@ -2,10 +2,11 @@ This is preliminary documentation for HoverRace 2.0 using CMake.  For the stable
 
 # Supported compilers on Windows
 
-We currently support Visual Studio 2013 (_aka_ Visual Studio 12.0), including the free Community and Express editions.
+We currently support Visual Studio 2013 (_aka_ Visual Studio 12.0), including the free Community and Express editions.  Visual Studio 2015 Preview is tentatively supported.
 
  * [Visual Studio Community 2013](http://www.visualstudio.com/products/visual-studio-community-vs)
  * [Visual Studio Express 2013 for Windows Desktop](http://www.visualstudio.com/en-us/downloads/download-visual-studio-vs#DownloadFamilies_2)
+ * [Visual Studio 2015 Preview](http://www.visualstudio.com/en-us/downloads/visual-studio-2015-downloads-vs.aspx)
 
 # Dependencies
 
@@ -26,7 +27,10 @@ On Windows, we use CMake to generate the Visual Studio project files.  CMake com
    * `BOOST_INCLUDEDIR` (string) - Typically, the root of your Boost installation (e.g. "C:\\Libraries\\boost_1_55")
    * `BOOST_LIBRARYDIR` (string) - Where the _32-bit_ Boost libraries were installed (e.g. "C:\\Libraries\\boost_1_55\\lib32-msvc-12.0")
  1. Press the "Configure" button.  When prompted for a generator, select the Visual Studio version being used, with the "Use default native compilers" option:
-   * **Visual Studio 12** for Visual Studio 2013 and Visual Studio Express 2013.
+   * Visual Studio 2013 and Visual Studio Express 2013: **Visual Studio 12**
+   * Visual Studio 2015 Preview:
+     * CMake 3.1 or later: **Visual Studio 14**
+     * Before CMake 3.1: **Visual Studio 12**
  1. If everything went well, press the "Generate" button to generate the project files.
 
 You will now have a "hoverrace.sln" file in the destination directory which you can open with Visual Studio.  It contains all of the projects necessary to build HoverRace.
