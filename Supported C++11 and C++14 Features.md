@@ -27,6 +27,12 @@ Range `for` | :white_check_mark: | | :white_check_mark: | :white_check_mark: | :
 &nbsp;&nbsp;&nbsp;&nbsp;Default params | :x: | | :white_check_mark: | :warning: | :white_check_mark: | [GCC PR c++/60367](https://gcc.gnu.org/bugzilla/show_bug.cgi?id=60367)
 &nbsp;&nbsp;&nbsp;&nbsp;Return value | :white_check_mark: | | :white_check_mark: | :white_check_mark: | :white_check_mark:
 
+Standard library:
+
+Feature | Can use? | &nbsp; | VS | GCC | Clang | Comments
+------- | -------- | --- | --- | --- | ----- | ---
+`std::put_time` | :x: | | :white_check_mark: | :x: | :white_check_mark: | [GCC PR c++/54354](https://gcc.gnu.org/bugzilla/show_bug.cgi?id=54354)
+
 References:
 
 * http://blogs.msdn.com/b/vcblog/archive/2013/12/02/c-11-14-core-language-features-in-vs-2013-and-the-nov-2013-ctp.aspx
