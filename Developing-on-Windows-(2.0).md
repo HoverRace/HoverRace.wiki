@@ -14,7 +14,7 @@ We currently support Visual Studio 2013 (_aka_ Visual Studio 12.0), including th
    * [CMake](http://www.cmake.org/)
    * [Visual C++ Compiler November 2013 CTP](http://www.microsoft.com/en-us/download/details.aspx?id=41151)
  * Libraries
-   * [Boost](http://boost.teeks99.com/) - any version later than 1.42 is supported.
+   * [Boost](http://boost.teeks99.com/) - Any version 1.54 or later is supported.
      * [Boost 1.55 Installer (32-bit for Visual Studio 2013)](http://sourceforge.net/projects/boost/files/boost-binaries/1.55.0-build2/boost_1_55_0-msvc-12.0-32.exe/download)
 
 # Running CMake
