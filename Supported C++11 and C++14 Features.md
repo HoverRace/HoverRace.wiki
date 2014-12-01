@@ -6,7 +6,7 @@ Compilers:
 
 * **VS** - Visual Studio 2013 + Nov 2013 CTP
 * **GCC** - GCC 4.8.0
-* **Clang** - Clang 3.3
+* **Clang** - Clang 3.3 (with libstdc++ 4.8.0)
 
 :white_check_mark: Supported |
 :warning: Supported, with limitations |
@@ -29,9 +29,9 @@ Range `for` | :white_check_mark: | | :white_check_mark: | :white_check_mark: | :
 
 Standard library:
 
-Feature | Can use? | &nbsp; | VS | GCC | Clang | Comments
+Feature | Can use? | &nbsp; | VS | libstdc++ | Comments
 ------- | -------- | --- | --- | --- | ----- | ---
-`std::put_time` | :x: | | :white_check_mark: | :x: | :white_check_mark: | [GCC PR c++/54354](https://gcc.gnu.org/bugzilla/show_bug.cgi?id=54354)
+`std::put_time` | :x: | | :white_check_mark: | :x: | [libstdc++ PR 54354](https://gcc.gnu.org/bugzilla/show_bug.cgi?id=54354)
 
 References:
 
