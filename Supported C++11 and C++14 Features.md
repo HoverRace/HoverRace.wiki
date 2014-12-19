@@ -32,6 +32,7 @@ Standard library:
 Feature | Can use? | &nbsp; | VS | libstdc++ | Comments
 ------- | -------- | --- | --- | --- | ----- | ---
 `std::make_unique` | :x: | | :white_check_mark: | :x: | [libstdc++ 4.9](https://gcc.gnu.org/gcc-4.9/changes.html)
+`std::optional` | :x: | | :x: | :x: | Use `boost::optional`
 `std::put_time` | :x: | | :white_check_mark: | :x: | [libstdc++ PR 54354](https://gcc.gnu.org/bugzilla/show_bug.cgi?id=54354)
 
 References:
