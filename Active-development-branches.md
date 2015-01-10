@@ -14,6 +14,16 @@ Currently unmaintained -- there's some loose ends, but with some feature-cutting
 
 Experiment in bringing in libcurl as an external library that's built with the rest of the sources (like we do with Lua and Luabind).  This is mainly for the benefit of the Windows build (it's a bit of a pain to keep the DLL updated since we disable so many features).
 
+## [dialog](https://github.com/HoverRace/HoverRace/tree/dialog)
+
+Unstable branch for dialog scene action overhaul (in preparation for UI support for gamepads).
+
+## [external-libs](https://github.com/HoverRace/HoverRace/tree/external-libs)
+
+[#267](https://github.com/HoverRace/HoverRace/issues/267)
+
+Experiment in separating out the Win32 library dependencies into a separate repository.
+
 ## [page](https://github.com/HoverRace/HoverRace/tree/page)
 
 [#193](https://github.com/HoverRace/HoverRace/issues/193)
@@ -25,7 +35,3 @@ Experiment in supporting formatted text in UI widgets.
 [#248](https://github.com/HoverRace/HoverRace/issues/248)
  
 Ongoing unstable branch for major changes to how rulebooks are defined.  ~~Sometimes~~ often completely broken.
-
-## [viewports](https://github.com/HoverRace/HoverRace/tree/viewports)
-
-Unstable branch for local multiplayer (split-screen) support.
