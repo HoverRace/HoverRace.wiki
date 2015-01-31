@@ -14,10 +14,6 @@ Currently unmaintained -- there's some loose ends, but with some feature-cutting
 
 Experiment in bringing in libcurl as an external library that's built with the rest of the sources (like we do with Lua and Luabind).  This is mainly for the benefit of the Windows build (it's a bit of a pain to keep the DLL updated since we disable so many features).
 
-## [dialog](https://github.com/HoverRace/HoverRace/tree/dialog)
-
-Unstable branch for dialog scene action overhaul (in preparation for UI support for gamepads).
-
 ## [external-libs](https://github.com/HoverRace/HoverRace/tree/external-libs)
 
 [#267](https://github.com/HoverRace/HoverRace/issues/267)
