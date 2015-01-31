@@ -30,10 +30,6 @@ Experiment in separating out the Win32 library dependencies into a separate repo
 
 Experiment in supporting formatted text in UI widgets.
 
-## [parent](https://github.com/HoverRace/HoverRace/tree/parent)
-
-Experiment in making widgets aware of their containers.  This might make focus traversal easier, or it might not.
-
 ## [rulebook](https://github.com/HoverRace/HoverRace/tree/rulebook)
 
 [#248](https://github.com/HoverRace/HoverRace/issues/248)
