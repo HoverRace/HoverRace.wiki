@@ -2,20 +2,21 @@ This is preliminary documentation for HoverRace 2.0 using CMake.  For the stable
 
 # Supported compilers on Windows
 
-We currently support Visual Studio 2013 (_aka_ Visual Studio 12.0), including the free Community and Express editions.  Visual Studio 2015 Preview is tentatively supported.
+We currently support Visual Studio 2013 (_aka_ Visual Studio 12.0), including the free Community and Express editions.  Visual Studio 2015 is tentatively supported.
 
  * [Visual Studio Community 2013](http://www.visualstudio.com/products/visual-studio-community-vs)
  * [Visual Studio Express 2013 for Windows Desktop](http://www.visualstudio.com/en-us/downloads/download-visual-studio-vs#DownloadFamilies_2)
- * [Visual Studio 2015 Preview](http://www.visualstudio.com/en-us/downloads/visual-studio-2015-downloads-vs.aspx)
+ * [Visual Studio 2015](https://www.visualstudio.com/en-us/products/vs-2015-product-editions.aspx)
 
 # Dependencies
 
  * Tools
    * [CMake](http://www.cmake.org/)
-   * [Visual C++ Compiler November 2013 CTP](http://www.microsoft.com/en-us/download/details.aspx?id=41151)
+   * If using VS2013: [Visual C++ Compiler November 2013 CTP](http://www.microsoft.com/en-us/download/details.aspx?id=41151)
  * Libraries
-   * [Boost](http://boost.teeks99.com/) - Any version 1.54 or later is supported.
-     * [Boost 1.55 Installer (32-bit for Visual Studio 2013)](http://sourceforge.net/projects/boost/files/boost-binaries/1.55.0-build2/boost_1_55_0-msvc-12.0-32.exe/download)
+   * Boost - Any version 1.54 or later is supported.
+     * [Boost 1.59 Installer (32-bit for Visual Studio 2013)](http://sourceforge.net/projects/boost/files/boost-binaries/1.59.0/boost_1_59_0-msvc-12.0-32.exe/download)
+     * [Boost 1.59 Installer (32-bit for Visual Studio 2015)](http://sourceforge.net/projects/boost/files/boost-binaries/1.59.0/boost_1_59_0-msvc-14.0-32.exe/download)
 
 # Running CMake
 
