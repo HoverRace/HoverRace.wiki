@@ -22,6 +22,7 @@ SDL 2.0.0 or later is required, along with the standard extension libraries: SDL
     sudo apt-get install build-essential cmake pkg-config libxdg-basedir-dev \
         gettext libcurl4-gnutls-dev libopenal-dev libalut-dev \
         libboost-filesystem-dev libboost-log-dev libboost-thread-dev \
+        libboost-locale-dev \
         libsdl2-dev libsdl2-image-dev libsdl2-ttf-dev
 
 Additionally, if you want to build with Clang 3.4 instead of GCC 4.8:
