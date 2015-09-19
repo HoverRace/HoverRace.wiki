@@ -16,7 +16,7 @@ Compilers:
 Feature | Can use? | &nbsp; | VS | GCC | Clang | Comments
 ------- | -------- | --- | --- | --- | ----- | ---
 `auto` | :white_check_mark: | | :white_check_mark: | :white_check_mark: | :white_check_mark:
-`constexpr` | :warning: | | :warning: | :white_check_mark: | :white_check_mark: | [Vars and free fns](http://herbsutter.com/2013/11/18/visual-c-compiler-november-2013-ctp/#comment-13556)
+`constexpr` | :warning: | | :warning: | :white_check_mark: | :white_check_mark: | [No extended constexpr](http://blogs.msdn.com/b/vcblog/archive/2015/06/02/constexpr-complete-for-vs-2015-rtm-c-11-compiler-c-17-stl.aspx)
 `default` functions | :white_check_mark: | | :white_check_mark: | :white_check_mark: | :white_check_mark:
 `delete` functions | :white_check_mark: | | :white_check_mark: | :white_check_mark: | :white_check_mark:
 `[[deprecated]]` | :x: | | :x: | :x: | :x: | [GCC 4.9](https://gcc.gnu.org/gcc-4.9/changes.html), [Clang 3.4](http://llvm.org/releases/3.4/tools/clang/docs/ReleaseNotes.html)
