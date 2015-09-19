@@ -4,7 +4,7 @@ This is a table of [C++11](https://en.wikipedia.org/wiki/C%2B%2B11)/[14](https:/
 
 Compilers:
 
-* **VS** - Visual Studio 2013 + Nov 2013 CTP
+* **VS** - Visual Studio 2015
 * **GCC** - GCC 4.8.0
 * **Clang** - Clang 3.3 (with libstdc++ 4.8.0)
 
