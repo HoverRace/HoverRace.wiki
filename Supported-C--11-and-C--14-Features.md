@@ -19,7 +19,7 @@ Feature | Can use? | &nbsp; | VS | GCC | Clang | Comments
 `constexpr` | :warning: | | :warning: | :white_check_mark: | :white_check_mark: | [No extended constexpr](http://blogs.msdn.com/b/vcblog/archive/2015/06/02/constexpr-complete-for-vs-2015-rtm-c-11-compiler-c-17-stl.aspx)
 `default` functions | :white_check_mark: | | :white_check_mark: | :white_check_mark: | :white_check_mark:
 `delete` functions | :white_check_mark: | | :white_check_mark: | :white_check_mark: | :white_check_mark:
-`[[deprecated]]` | :x: | | :x: | :x: | :x: | [GCC 4.9](https://gcc.gnu.org/gcc-4.9/changes.html), [Clang 3.4](http://llvm.org/releases/3.4/tools/clang/docs/ReleaseNotes.html)
+`[[deprecated]]` | :x: | | :white_check_mark: | :x: | :x: | [GCC 4.9](https://gcc.gnu.org/gcc-4.9/changes.html), [Clang 3.4](http://llvm.org/releases/3.4/tools/clang/docs/ReleaseNotes.html)
 Lambdas | :white_check_mark: | | :white_check_mark: | :white_check_mark: | :white_check_mark:
 `nullptr` | :white_check_mark: | | :white_check_mark: | :white_check_mark: | :white_check_mark:
 Range `for` | :white_check_mark: | | :white_check_mark: | :white_check_mark: | :white_check_mark:
