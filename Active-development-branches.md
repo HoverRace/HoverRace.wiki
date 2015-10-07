@@ -10,10 +10,6 @@
 
 Currently unmaintained -- there's some loose ends, but with some feature-cutting and bug fixes could in theory be made into a release if somebody wants to take it.
 
-## [boost-locale](https://github.com/HoverRace/HoverRace/tree/boost-locale)
-
-Replacing gettext with Boost.Locale.
-
 ## [curl](https://github.com/HoverRace/HoverRace/tree/curl)
 
 Experiment in bringing in libcurl as an external library that's built with the rest of the sources (like we do with Lua and Luabind).  This is mainly for the benefit of the Windows build (it's a bit of a pain to keep the DLL updated since we disable so many features).
