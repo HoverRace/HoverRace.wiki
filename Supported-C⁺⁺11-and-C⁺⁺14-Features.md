@@ -5,7 +5,7 @@ This is a table of [C++11](https://en.wikipedia.org/wiki/C%2B%2B11)/[14](https:/
 Compilers:
 
 * **VS** - Visual Studio 2015
-* **GCC** - GCC 4.8.0
+* **GCC** - GCC 4.8.4
 * **Clang** - Clang 3.3 (with libstdc++ 4.8.0)
 
 :white_check_mark: Supported |
