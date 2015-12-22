@@ -16,38 +16,15 @@ Options for getting the latest Gettext tools for Windows:
 
 Be sure to add the tools to your `PATH`.
 
-# Updating the translations
+# Updating and compiling the translations
 
-**Note:** This is only for developers.
-
-This will extract the translatable strings from the C++ sources and merge the entries into the .po files.
-
-First, install the Gettext tools (see above).
-
-Then, run (from the directory where you checked out the sources):
-
-    build\update-po
-
-# Compiling the translations
-
-**Note:** This is only for developers and testers.
-
-This will compile the .po files into .mo files.
-
-First, install the Gettext tools (see above).
-
-Then, run (from the directory where you checked out the sources):
-
-    build\gen-mo
-
-The compiled .mo files can be found in the share/locale folder.
+The translation files are now updated and compiled as part of the build process, so the sources should already be up-to-date.
 
 # Testing the translations
 
-**Option 1:** Set the "LANG" environment variable when running hoverrace.exe:
+**Option 1:** Choose a new default locale in the game.
 
-    set LANG=en_US@piglatin
-    Debug\HoverRace
+Main Menu: Settings -> Language
 
 **Option 2:** Pass the "-L" command-line argument to hoverrace.exe:
 
