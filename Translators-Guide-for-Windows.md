@@ -11,8 +11,8 @@ Windows .po editors:
 
 **Note:** This is only for developers and testers.
 
-The latest Gettext tools for Windows can be downloaded here (no installer):
-<http://ftp.gnome.org/pub/gnome/binaries/win32/dependencies/gettext-tools-0.17.zip>
+Options for getting the latest Gettext tools for Windows:
+<http://www.boost.org/doc/libs/1_60_0/libs/locale/doc/html/gettext_for_windows.html>
 
 Be sure to add the tools to your `PATH`.
 
