@@ -19,7 +19,7 @@ SDL 2.0.0 or later is required, along with the standard extension libraries: SDL
 
 **Ubuntu 14.04 (Trusty) and later, Debian 7.0 (wheezy) and later**
 
-    sudo apt-get install build-essential cmake pkg-config libxdg-basedir-dev \
+    sudo apt install build-essential cmake pkg-config libxdg-basedir-dev \
         gettext libcurl4-gnutls-dev libopenal-dev libalut-dev libyaml-dev \
         libboost-filesystem-dev libboost-log-dev libboost-thread-dev \
         libboost-locale-dev \
@@ -27,7 +27,7 @@ SDL 2.0.0 or later is required, along with the standard extension libraries: SDL
 
 Additionally, if you want to build with Clang 3.4 instead of GCC 4.8:
 
-    sudo apt-get install clang-3.4 \
+    sudo apt install clang-3.4 \
         libboost-filesystem1.54-dev libboost-thread1.54-dev
 
 # Running CMake
